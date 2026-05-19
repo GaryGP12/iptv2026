@@ -1,0 +1,121 @@
+#EXTM3U
+#EXTINF:-1,mtv
+http://live.izzitv.mx/Content/HLS/Live/Channel(MTV_Live_HD)/index.m3u8
+#EXTINF:-1,foro tv
+http://live.izzitv.mx/Content/HLS/Live/Channel(FORO_TV)/index.m3u8
+#EXTINF:-1,gala tv
+http://live.izzitv.mx/Content/HLS/Live/Channel(GALA_TV)/index.m3u8
+#EXTINF:-1,canal 5
+http://live.izzitv.mx/Content/HLS/Live/Channel(XHGC)/index.m3u8
+#EXTINF:-1,el gourmet
+http://live.izzitv.mx/Content/HLS/Live/Channel(EL_GOURMET)/index.m3u8
+#EXTINF:-1,espn 2
+http://live.izzitv.mx/Content/HLS/Live/Channel(ESPN2_HD)/index.m3u8
+#EXTINF:-1,unicable
+http://live.izzitv.mx/Content/HLS/Live/Channel(UNICABLE_HD)/index.m3u8
+#EXTINF:-1,ritmoson
+http://live.izzitv.mx/Content/HLS/Live/Channel(RITMOSON)/index.m3u8
+#EXTINF:-1,espn 3
+http://live.izzitv.mx/Content/HLS/Live/Channel(ESPN3)/index.m3u8
+#EXTINF:-1,canal f1
+http://live.izzitv.mx/Content/HLS/Live/Channel(CANAL_F1_LATAM)/index.m3u8
+#EXTINF:-1,espn hd
+http://live.izzitv.mx/Content/HLS/Live/Channel(ESPN_HD)/index.m3u8
+#EXTINF:-1,univision tdn
+http://live.izzitv.mx/Content/HLS/Live/Channel(UNIVISION_TDN)/index.m3u8
+#EXTINF:-1,paramount channel
+http://live.izzitv.mx/Content/HLS/Live/Channel(PARAMOUNT_CHANNEL)/index.m3u8
+#EXTINF:-1,bandamax
+http://live.izzitv.mx/Content/HLS/Live/Channel(BANDAMAX)/index.m3u8
+#EXTINF:-1,sundance channel
+http://live.izzitv.mx/Content/HLS/Live/Channel(SUNDANCE_CHANNEL)/index.m3u8
+#EXTINF:-1, estrellas 
+http://live.izzitv.mx/Content/HLS/Live/Channel(ESTRELLAS_SD)/index.m3u8
+#EXTINF:-1,gala tv sd
+http://live.izzitv.mx/Content/HLS/Live/Channel(GALATV_SD)/index.m3u8
+#EXTINF:-1, amc hd
+http://live.izzitv.mx/Content/HLS/Live/Channel(AMC_HD)/index.m3u8
+#EXTINF:-1,milenio hd
+http://live.izzitv.mx/Content/HLS/Live/Channel(MILENIO_HD)/index.m3u8
+#EXTINF:-1,hola tv
+http://live.izzitv.mx/Content/HLS/Live/Channel(HOLA_TV)/index.m3u8
+#EXTINF:-1,nat geo
+http://live.izzitv.mx/Content/HLS/Live/Channel(NAT_GEO)/index.m3u8
+#EXTINF:-1,nat geo wild
+http://live.izzitv.mx/Content/HLS/Live/Channel(NAT_GEO_WILD)/index.m3u8
+#EXTINF:-1,tdn
+http://live.izzitv.mx/Content/HLS/Live/Channel(TDN)/index.m3u8
+#EXTINF:-1,nba tv
+http://live.izzitv.mx/Content/HLS/Live/Channel(NBA_TV)/index.m3u8
+#EXTINF:-1,
+http://live.izzitv.mx/Content/HLS/Live/Channel(ATRES_SERIES)/index.m3u8
+#EXTINF:-1,tiin
+http://live.izzitv.mx/Content/HLS/Live/Channel(TIIN)/index.m3u8
+#EXTINF:-1,nick
+http://live.izzitv.mx/Content/HLS/Live/Channel(NICK_JR)/index.m3u8
+#EXTINF:-1,nick jr
+http://live.izzitv.mx/Content/HLS/Live/Channel(NICK_HD)/Stream(04)/index.m3u8
+#EXTINF:-1,comedy central
+http://live.izzitv.mx/Content/HLS/Live/Channel(Comedy_Central)/index.m3u8
+#EXTINF:-1,23 - 290 CartoonNetwork
+http://181.78.105.146:2000/play /a03k/index.m3u8
+#EXTINF:-1,25-292 Discovery kids
+http://181.78.105.146:2000/play/a015/index.m3u8
+#EXTINF:-1,27-286 NICKELODEON
+http://181.78. 105.146:2000/play/a014/index.m3u8
+#EXTINF:-1,29-236 DH&H
+http://181.78.105.146:2000/play/a03g/index.m3u8
+#EXTINF:-1,30-214 TNTSE
+http://181.78.105.146:2000/play/a00m/index.m3u8
+#EXTINF:-1,31-370 TNT
+http://181.78.105.146:2000/play/a018/index.m3u8
+#EXTINF:-1,208 SONY
+http://181.78.105.146:2000/play/a002/index.m3u8
+#EXTINF:-1,101 Uno
+http://181.78.105.146:2000/play/a04p/index.m3u8
+#EXTINF:-1,102 CANAL DE LAS ESTRELLAS
+http://181.78.105.146:2000/play/a00g/index.m3u8
+#EXTINF:-1,103 Imagen
+http://181.78.105.146:2000/play/a00h/index.m3u8
+#EXTINF:-1,105 Cinco
+http://181.78.105.146:2000/play/a038/index.m3u8
+#EXTINF:-1,106 Multimedios
+http://181.78.105.146:2000/play/a039/index.m3u8
+#EXTINF:-1,107 Siete
+http://181.78.105.146:2000/play/a00i/index.m3u8
+#EXTINF:-1,111 UNA VEZ
+http://181.78.105.146:2000/play/a03a/index.m3u8
+#EXTINF:-1,114 Canal 14
+http://181.78.105.146:2000/play/a044/index.m3u8
+#EXTINF:-1,120 UNAM
+http://181.78.105.146 :2000/play/a045/index.m3u8
+#EXTINF:-1,122 Canal22
+http://181.78.105.146:2000/play/a00j/index.m3u8
+#EXTINF:-1,145 Congreso
+http://181.78.105.146:2000/play /a046/index.m3u8
+#EXTINF:-1,152 MVSTV
+http://181.78.105.146:2000/play/a03b/index.m3u8
+#EXTINF:-1,206 Universal
+http://181.78.105.146:2000/play/a03d/index.m3u8
+#EXTINF:-1,210 WB
+http://181.78.105.146:2000/play/a01f/index.m3u8
+#EXTINF:-1,222 AXN
+http://181.78.105.146:2000/play/a05y/index.m3u8
+#EXTINF:-1,224 FX
+http://181.78.105.146:2000/play/a05z/index.m3u8
+#EXTINF:-1,226 Espacio MX
+http://181.78.105.146 :2000/play/a04x/index.m3u8
+#EXTINF:-1,230 A&E
+http://181.78.105.146:2000/play/a03f/index.m3u8
+#EXTINF:-1,234 Investigación Descubrimiento La
+http://181.78.105.146:2000 /play/a04y/index.m3u8
+#EXTINF:-1,240 TLC
+http://181.78.105.146:2000/play/a03h/index.m3u8
+#EXTINF:-1,242 Vida útil
+http://181.78.105.146:2000/play/a01i/index.m3u8
+#EXTINF:-1,246 HOLA
+http://181.78.105.146:2000/play/a00n/index.m3u8
+#EXTINF:-1,248 E !
+http://181.78.105.146:2000/play/a03i/index.m3u8
+#EXTINF:-1,250 TBS
+http://181.78.105.146:2000/play/a00o/index.m3u8
